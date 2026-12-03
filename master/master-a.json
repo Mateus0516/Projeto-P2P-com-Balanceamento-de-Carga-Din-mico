@@ -3,7 +3,7 @@
   "node_id": "cf662f72-9291-48fd-bc0e-591eea76e6b1",
   "node_label": "grupo_07_master_01",
   "node_role": "master",
-  "host": "127.0.0.1",
+  "host": "10.62.220.22",
   "port": 9000,
   "uuid": "cf662f72-9291-48fd-bc0e-591eea76e6b1",
   "label": "grupo_07_master_01",
@@ -21,12 +21,12 @@
   "min_home_workers": 1,
   "peers": [
     {
+      "group_label": "grupo_09",
+      "node_id": "409bc4dc-355f-432a-ac4b-3bfb7c834e4a",
+      "node_label": "grupo_09_master_01",
       "node_role": "master",
-      "host": "127.0.0.1",
-      "group_label": "grupo_07",
-      "node_label": "grupo_07_master_02",
-      "port": 9001,
-      "node_id": "b711828d-b138-4ea2-b18d-5a3ff7c2c578"
+      "host": "10.62.220.26",
+      "port": 9101
     }
   ]
 }

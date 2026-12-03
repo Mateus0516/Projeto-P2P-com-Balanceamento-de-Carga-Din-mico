@@ -19,5 +19,15 @@
     "port": 9001,
     "uuid": "b711828d-b138-4ea2-b18d-5a3ff7c2c578",
     "label": "grupo_07_master_02"
+  },
+  "home_master": {
+    "group_label": "grupo_07",
+    "node_id": "b711828d-b138-4ea2-b18d-5a3ff7c2c578",
+    "node_label": "grupo_07_master_02",
+    "node_role": "master",
+    "host": "127.0.0.1",
+    "port": 9001,
+    "uuid": "b711828d-b138-4ea2-b18d-5a3ff7c2c578",
+    "label": "grupo_07_master_02"
   }
 }
